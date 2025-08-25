@@ -1,40 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/create-next-app).
+# AI-Based Timetable Generation System
+
+A comprehensive web-based timetable generation system aligned with NEP 2020 guidelines for multidisciplinary education structures.
+
+## Features
+
+### 🎯 NEP 2020 Compliance
+- Support for multidisciplinary course structures
+- Flexible credit system integration
+- Multiple program types (B.Ed, M.Ed, FYUP, ITEP)
+- Theory and practical session management
+
+### 🤖 AI-Powered Optimization
+- Advanced constraint satisfaction algorithms
+- Genetic algorithm optimization
+- Simulated annealing for conflict resolution
+- Intelligent resource allocation
+
+### 📊 Comprehensive Dashboard
+- Interactive timetable generation
+- Real-time conflict detection
+- Statistical analysis and reporting
+- Multi-program support
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+- Node.js 18+ 
+- npm or yarn
 
+### Installation & Running
+
+1. Install dependencies
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Start the development server
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/route.ts`. The page auto-updates as you edit the file.
+3. Open your browser and navigate to `http://localhost:3000`
 
-## Learn More
+## System Architecture
 
-To learn more about Next.js, take a look at the following resources:
+```
+├── src/
+│   ├── types/index.ts          # NEP 2020 data models
+│   ├── lib/optimizer.ts        # AI optimization algorithms
+│   ├── components/             # React UI components
+│   │   └── TimetableDashboard.tsx
+│   └── app/
+│       ├── api/                # Backend API routes
+│       │   ├── courses/
+│       │   └── timetable/
+│       └── page.tsx           # Main application page
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Educational Programs Supported
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **B.Ed**: Bachelor of Education (2-year program)
+- **M.Ed**: Master of Education (Advanced research)
+- **FYUP**: Four Year Undergraduate Programme (Multidisciplinary)
+- **ITEP**: Integrated Teacher Education Programme (4-year integrated)
 
-## Deploy on Vercel
+## Current Status
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+✅ **Completed Features:**
+- Project scaffolding with Next.js 15.5.0
+- NEP 2020 compliant data models
+- AI optimization algorithm structure
+- API endpoints for courses and timetable generation
+- Interactive dashboard with tabbed interface
+- Mock data for testing and demonstration
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+⚠️ **In Progress:**
+- Advanced AI optimizer integration
+- Database connectivity
+- Enhanced UI components
 
-## API Routes
+## Technical Stack
 
-This directory contains example API routes for the headless API app.
+- **Framework**: Next.js 15.5.0 with TypeScript
+- **Styling**: Tailwind CSS
+- **Architecture**: RESTful API with React frontend
+- **Algorithms**: Genetic Algorithm, Simulated Annealing, CSP
 
-For more details, see [route.js file convention](https://nextjs.org/docs/app/api-reference/file-conventions/route).
+---
+
+**Built with ❤️ for the future of education in India**
